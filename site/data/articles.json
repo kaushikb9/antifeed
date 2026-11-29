@@ -2228,7 +2228,9 @@
         "coding-agents",
         "agent-feedback",
         "serving"
-      ]
+      ],
+      "resurfaced": "2026-11-29",
+      "resurfaced_note": "You starred this but never opened it. Quiet news day, and its point about cheap, verifiable feedback applies directly to your agent platform."
     },
     {
       "id": "2026-09-19-harness-design-empirical-study",
