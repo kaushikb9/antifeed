@@ -2622,7 +2622,9 @@
         "agents",
         "harness-design",
         "measuring-ai"
-      ]
+      ],
+      "resurfaced": "2026-12-01",
+      "resurfaced_note": "Five months of real token spend and revert rates, the closest thing to a cost-per-merged-PR baseline for your rollout numbers."
     },
     {
       "id": "2026-10-12-you-still-have-to-think",
