@@ -2794,6 +2794,26 @@
         "harness",
         "platform"
       ]
+    },
+    {
+      "id": "2026-12-02-claude-5-minute-cache-cost",
+      "date": "2026-12-02",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "author": "Daniel Van den Berghe",
+      "source": "Requesty",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "hn_url": "https://news.ycombinator.com/item?id=50717029",
+      "published": "2026-12-01",
+      "hn_points": 381,
+      "hn_comments": 171,
+      "read_minutes": 10,
+      "hook": "Over 30 days of coding-agent traffic, Claude cache rebuilds after pauses cost 23% of the bill versus 9% for GPT. Idle engineers cost real money. Written by a gateway vendor.",
+      "evergreen": false,
+      "tier": "must",
+      "tags": [
+        "inference-cost",
+        "coding-agents"
+      ]
     }
   ]
 }
