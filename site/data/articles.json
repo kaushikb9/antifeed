@@ -2601,7 +2601,9 @@
       "tags": [
         "inference-cost",
         "model-routing"
-      ]
+      ],
+      "resurfaced": "2026-12-03",
+      "resurfaced_note": "After yesterday's cache-cost numbers, this is the other lever: what a month on a cheap model actually changed day to day."
     },
     {
       "id": "2026-10-11-cockroach-hospital-agents",
