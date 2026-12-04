@@ -2795,7 +2795,9 @@
         "agents",
         "harness",
         "platform"
-      ]
+      ],
+      "resurfaced": "2026-12-04",
+      "resurfaced_note": "Front page is all open-weight model launches today; this is the harness write-up worth your time instead."
     },
     {
       "id": "2026-12-02-claude-5-minute-cache-cost",
