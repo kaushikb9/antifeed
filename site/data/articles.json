@@ -2818,6 +2818,27 @@
         "inference-cost",
         "coding-agents"
       ]
+    },
+    {
+      "id": "2026-12-05-intellectual-debt-genai",
+      "date": "2026-12-05",
+      "title": "Intellectual Debt After Generative AI",
+      "author": "James O'Sullivan",
+      "source": "Noema",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=50757517",
+      "published": "2026-12-03",
+      "hn_points": 548,
+      "hn_comments": 374,
+      "read_minutes": 23,
+      "hook": "AI lets teams ship work nobody understands, and it feels easier, so the gap hides. Students with ChatGPT scored 48% better in practice, then 17% worse without it.",
+      "evergreen": false,
+      "tier": "must",
+      "tags": [
+        "ai-adoption",
+        "expertise",
+        "org-design"
+      ]
     }
   ]
 }
