@@ -2839,6 +2839,27 @@
         "expertise",
         "org-design"
       ]
+    },
+    {
+      "id": "2026-12-06-bitter-lesson-agent-memory",
+      "date": "2026-12-06",
+      "title": "The bitter lesson for agent memory",
+      "author": "Arjun Kumar",
+      "source": "Hatchery",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "hn_url": "https://news.ycombinator.com/item?id=50779419",
+      "published": "2026-12-02",
+      "hn_points": 242,
+      "hn_comments": 78,
+      "read_minutes": 17,
+      "hook": "Letting an agent run SQL over its raw event log scored 85.7% on a memory benchmark at $4.73, beating Mem0's 70.7% at $96. Skip the memory layer. Author sells the tooling.",
+      "evergreen": false,
+      "tier": "must",
+      "tags": [
+        "agents",
+        "harness-design",
+        "memory"
+      ]
     }
   ]
 }
