@@ -941,6 +941,8 @@
       "hook": "A real RAG deployment at 15,000 questions a day, all in one Postgres table. Ingest where data lives, fuse several scorers. The bursting trick for Slack threads maps straight onto kbOS.",
       "evergreen": false,
       "tier": "more",
+      "resurfaced": "2026-12-07",
+      "resurfaced_note": "You saved this in August and the knowledge graph work is on your list now; it is eleven minutes of a real system's design choices.",
       "tags": [
         "rag",
         "llm-systems",
