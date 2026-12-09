@@ -2111,7 +2111,9 @@
         "harness-design",
         "benchmarks",
         "developer-productivity"
-      ]
+      ],
+      "resurfaced": "2026-12-09",
+      "resurfaced_note": "Before you trust any vendor token-savings claim in your rollout budget, this shows how to check it against real cost."
     },
     {
       "id": "2026-09-13-pragmatic-engineer-code-reviews",
