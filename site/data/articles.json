@@ -2866,6 +2866,27 @@
         "harness-design",
         "memory"
       ]
+    },
+    {
+      "id": "2026-12-10-lethain-100-prs-a-week",
+      "date": "2026-12-10",
+      "title": "Shipping 100+ PRs to production in a week",
+      "author": "Will Larson",
+      "source": "Irrational Exuberance",
+      "url": "https://lethain.com/passing-100-prs-in-a-week/",
+      "hn_url": "https://news.ycombinator.com/item?id=50604568",
+      "published": "2026-11-22",
+      "hn_points": 2,
+      "hn_comments": 3,
+      "read_minutes": 9,
+      "hook": "A fintech exec went from 5-10 merged PRs a week to 115, fixing one bottleneck at a time. Slow approvals turned out to be weak verification. He reports no defect data.",
+      "evergreen": false,
+      "tier": "must",
+      "tags": [
+        "coding-agents",
+        "ai-adoption",
+        "developer-productivity"
+      ]
     }
   ]
 }
