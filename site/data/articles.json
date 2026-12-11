@@ -2887,6 +2887,27 @@
         "ai-adoption",
         "developer-productivity"
       ]
+    },
+    {
+      "id": "2026-12-11-openrouter-state-of-ai",
+      "date": "2026-12-11",
+      "title": "State of AI 2026",
+      "author": "Peter Walker",
+      "source": "OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "hn_url": "https://news.ycombinator.com/item?id=50810899",
+      "published": null,
+      "hn_points": 629,
+      "hn_comments": 200,
+      "read_minutes": 34,
+      "hook": "Price per million tokens fell 84% this year, and caching drove the biggest share. 34 minutes buys a benchmark for your inference bill. OpenRouter sells routing and only counts its customers.",
+      "evergreen": false,
+      "tier": "must",
+      "tags": [
+        "inference-cost",
+        "model-routing",
+        "coding-agents"
+      ]
     }
   ]
 }
