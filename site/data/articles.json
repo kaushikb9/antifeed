@@ -2694,7 +2694,9 @@
         "coding-agents",
         "code-review",
         "developer-productivity"
-      ]
+      ],
+      "resurfaced": "2026-12-20",
+      "resurfaced_note": "You starred two code-review pieces this month; this is the first-hand version of how one agent-heavy team actually reviews."
     },
     {
       "id": "2026-10-20-employment-at-anthropic",
